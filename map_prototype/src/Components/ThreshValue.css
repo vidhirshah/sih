@@ -1,0 +1,39 @@
+.thresh-value-container {
+    position: relative;
+    width: 100%;
+    height: 50px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 12px;
+
+}
+.thresh-slider {
+    width: 50%;
+    height: 5px;
+    background: #ddd;
+    border-radius: 5px;
+    outline: none;
+}
+.slider-label {
+    position: absolute;
+    top: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+.min-label {
+    left: 20px;
+    font-size: larger;
+    margin-top: -20px;
+}
+.max-label {
+    right: 20px;
+    font-size: larger;
+    margin-top: -20px;
+}
+.thresh-slider:hover {
+    background: #ccc;
+}
+.thresh-slider:focus {
+    background: #888;
+}  

@@ -1,0 +1,6 @@
+.leaflet-container {
+    height: 60vh ;
+    width: 70vh ;
+    align-content: center;
+    margin-left: 20vh;
+}
